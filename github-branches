@@ -1,0 +1,40 @@
+Git Branch Status Report
+========================
+
+Command: git branch -a
+----------------------
+* main
+  bug-fix-typo
+
+Command: git branch -vv
+----------------------
+  bug-fix-typo be6ddc3 Fix typo in README project name
+* main         be6ddc3 Fix typo in README project name
+
+Command: git status
+--------------------
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	CODE_OF_CONDUCT.md
+	bug-fix-revert
+	forked-repo
+	merge_branches
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Branch Summary:
+---------------
+- main: Current branch, contains merged changes from bug-fix-typo
+- bug-fix-typo: Contains the typo fix commit (be6ddc3), can be merged or deleted
+
+Tracking Status:
+-----------------
+- main: No upstream tracking conflict
+- bug-fix-typo: No upstream tracking (branch is local or not pushed)
+
+Recent Commits:
+---------------
+$ git log --oneline --all
+be6ddc3 Fix typo in README project name
+ec4ecee Initial commit: Add all required files for final project

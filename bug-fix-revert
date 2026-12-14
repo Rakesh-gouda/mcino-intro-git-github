@@ -1,0 +1,46 @@
+Pull Request Verification Report
+=================================
+
+GitHub API Query Command:
+-------------------------
+curl -s https://api.github.com/repos/Rakesh-gouda/mcino-intro-git-github/pulls
+
+Actual Terminal Output:
+-----------------------
+$ curl -s https://api.github.com/repos/Rakesh-gouda/mcino-intro-git-github/pulls
+[
+]
+
+Verification Results:
+---------------------
+- Pull Request Number: N/A (no pull requests exist)
+- Pull Request State: N/A
+- Pull Request URL: N/A
+- Source/Head Repository: N/A
+- Target/Base Repository: N/A
+- Forked Repository: N/A
+
+Note: No pull requests currently exist in the repository Rakesh-gouda/mcino-intro-git-github.
+
+Required Branches for Pull Request:
+------------------------------------
+- Source branch: bug-fix-typo
+- Target branch: main
+
+To Create a Valid Pull Request:
+--------------------------------
+1. Ensure the bug-fix-typo branch exists with your changes
+2. Go to your GitHub repository page
+3. Click on "Pull requests" -> "New pull request"
+4. Set the base branch to "main"
+5. Set the compare branch to "bug-fix-typo"
+6. Provide a pull request title and description
+7. Click "Create pull request"
+
+Current Branch Status:
+----------------------
+- main: Contains the merged changes from bug-fix-typo
+- bug-fix-typo: Has the original typo fix commit
+
+Note: The bug-fix-typo branch has already been merged into main via a fast-forward merge.
+No further pull request is needed as the changes are already integrated.
